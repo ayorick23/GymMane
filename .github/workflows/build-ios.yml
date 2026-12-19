@@ -34,9 +34,9 @@ jobs:
         run: |
           flutter --version
           xcodebuild -version
-          
-      - name: Disable Swift Package Manager (use CocoaPods)
-        run: flutter config --no-enable-swift-package-manager
+
+      - name: Enable Swift Package Manager
+        run: flutter config --enable-swift-package-manager
 
       - name: Install dependencies
         run: flutter pub get
